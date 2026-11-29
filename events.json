@@ -1447,6 +1447,18 @@
    "time_guess": false
   },
   {
+   "uid": "jazz-jidm-10000063-1804417200-1804420800-jazzindermitte-de",
+   "source": "jidm",
+   "date": "2027-03-07",
+   "start": "11:00",
+   "title": "Familienkonzert | BENJAMIN HIMPEL & BENEDIKT JAHNEL: The Art of Duo",
+   "location": "Foyer der vhs, Spendhausstr. 6, Reutlingen, 727",
+   "url": "https://jazzindermitte.de/programm/familienkonzert-benjamin-himpel-benedikt-jahnel-the-art-of-duo/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
    "uid": "jazz-sudhaus-2027-05-01-leslie-mandoki",
    "source": "sudhaus",
    "date": "2027-05-01",
