@@ -1459,6 +1459,18 @@
    "time_guess": false
   },
   {
+   "uid": "jazz-jidm-10000064-1804883400-1804892400-jazzindermitte-de",
+   "source": "jidm",
+   "date": "2027-03-12",
+   "start": "20:30",
+   "title": "FEELIN' GOOD BLUES TRIO",
+   "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
+   "url": "https://jazzindermitte.de/programm/feelin-good-blues-trio/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
    "uid": "jazz-sudhaus-2027-05-01-leslie-mandoki",
    "source": "sudhaus",
    "date": "2027-05-01",
