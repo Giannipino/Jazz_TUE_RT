@@ -1471,6 +1471,18 @@
    "time_guess": false
   },
   {
+   "uid": "jazz-jidm-10000065-1804968000-1804978800-jazzindermitte-de",
+   "source": "jidm",
+   "date": "2027-03-13",
+   "start": "20:00",
+   "title": "THE K.U.H. TRIO | JAZZfrühling",
+   "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
+   "url": "https://jazzindermitte.de/programm/the-k-u-h-trio-jazzfruehling/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
    "uid": "jazz-sudhaus-2027-05-01-leslie-mandoki",
    "source": "sudhaus",
    "date": "2027-05-01",
