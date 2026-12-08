@@ -1156,6 +1156,18 @@
    "time_guess": false
   },
   {
+   "uid": "jazz-jazzclub-2027-01-06-jam-session-januar-2027",
+   "source": "jazzclub",
+   "date": "2027-01-06",
+   "start": "20:30",
+   "title": "Jam Session Januar 2027",
+   "location": "Club Voltaire",
+   "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/445-jam-session-januar-2027",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
    "uid": "jazz-jidm-10000042-1799440200-1799449200-jazzindermitte-de",
    "source": "jidm",
    "date": "2027-01-08",
@@ -1190,6 +1202,18 @@
    "title": "SEPTEMBER",
    "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
    "url": "https://jazzindermitte.de/programm/september/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
+   "uid": "jazz-jazzclub-2027-01-13-nikita-sipiagin-idle-moments-quartet",
+   "source": "jazzclub",
+   "date": "2027-01-13",
+   "start": "20:30",
+   "title": "Nikita Sipiagin ‘Idle Moments‘ Quartet",
+   "location": "Club Voltaire",
+   "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/501-nikita-sipiagin-idle-moments-quartet",
    "note": "",
    "cancelled": false,
    "time_guess": false
@@ -1231,6 +1255,18 @@
    "time_guess": false
   },
   {
+   "uid": "jazz-jazzclub-2027-01-22-cedric-hanriot-trio-the-french-songbook",
+   "source": "jazzclub",
+   "date": "2027-01-22",
+   "start": "20:00",
+   "title": "Cedric Hanriot Trio ‘The French Songbook’",
+   "location": "C. Bechstein Centrum",
+   "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/502-cedric-hanriot-trio-the-french-songbook",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
    "uid": "jazz-jidm-10000049-1800649800-1800658800-jazzindermitte-de",
    "source": "jidm",
    "date": "2027-01-22",
@@ -1250,6 +1286,18 @@
    "title": "SEARCHING FOR HOME",
    "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
    "url": "https://jazzindermitte.de/programm/searching-for-home/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
+   "uid": "jazz-jazzclub-2027-01-27-lukas-pfeil-the-sound-of-jazz-feat-pauli",
+   "source": "jazzclub",
+   "date": "2027-01-27",
+   "start": "20:30",
+   "title": "Lukas Pfeil ‘The Sound of Jazz’ feat. Pauline Ruhe",
+   "location": "Club Voltaire",
+   "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/503-lukas-pfeil-the-sound-of-jazz-feat-pauline-ruhe",
    "note": "",
    "cancelled": false,
    "time_guess": false
