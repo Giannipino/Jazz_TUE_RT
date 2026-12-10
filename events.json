@@ -1019,7 +1019,7 @@
    "title": "Cobario",
    "location": "Sudhaus Peripherie Werkstatt, Hechinger Str. 203, Tübingen",
    "url": "https://www.sudhaus-tuebingen.de/programm/details/cobario-3.html",
-   "note": "Genre: Folk • Jazz • Bossa Nova •Country",
+   "note": "Genre: Folk • Jazz • Bossa Nova • Country",
    "cancelled": false,
    "time_guess": false
   },
@@ -1339,6 +1339,18 @@
    "time_guess": false
   },
   {
+   "uid": "jazz-jazzclub-2027-02-03-jam-session-feb",
+   "source": "jazzclub",
+   "date": "2027-02-03",
+   "start": "20:30",
+   "title": "Jam Session Feb.",
+   "location": "Club Voltaire",
+   "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/482-jam-session-feb",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
    "uid": "jazz-jipk-2027-02-05-rainer-b-hm-trio",
    "source": "jipk",
    "date": "2027-02-05",
@@ -1348,7 +1360,10 @@
    "url": "https://jipk.net/2027-rainer-boehm-trio-feat-gregor-huebner/",
    "note": "",
    "cancelled": false,
-   "time_guess": false
+   "time_guess": false,
+   "also": [
+    "Jazzclub Tübingen"
+   ]
   },
   {
    "uid": "jazz-jidm-10000052-1801859400-1801868400-jazzindermitte-de",
@@ -1370,6 +1385,18 @@
    "title": "COSTA DEL SOUL",
    "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
    "url": "https://jazzindermitte.de/programm/costa-del-soul/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
+   "uid": "jazz-jazzclub-2027-02-10-lisa-wulff-quartett-feat-claus-st-tter-h",
+   "source": "jazzclub",
+   "date": "2027-02-10",
+   "start": "20:30",
+   "title": "Lisa Wulff Quartett feat. Claus Stötter ‘Hand auf’s Herz‘",
+   "location": "Club Voltaire",
+   "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/505-lisa-wulff-quartett-feat-claus-stoetter-hand-aufs-herz",
    "note": "",
    "cancelled": false,
    "time_guess": false
@@ -1411,6 +1438,18 @@
    "time_guess": false
   },
   {
+   "uid": "jazz-jazzclub-2027-02-17-jazzclub-jamsession-el-ritmo-latino",
+   "source": "jazzclub",
+   "date": "2027-02-17",
+   "start": "20:30",
+   "title": "Jazzclub Jamsession ‘El Ritmo Latino’",
+   "location": "Club Voltaire",
+   "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/506-jazzclub-jamsession-el-ritmo-latino",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
    "uid": "jazz-jidm-10000070-1802980800-1802991600-jazzindermitte-de",
    "source": "jidm",
    "date": "2027-02-18",
@@ -1418,6 +1457,18 @@
    "title": "JAZZ JAM on TOUR | MITTE goes Nürtingen",
    "location": "Kulturverein Provisorium e.V., Heiligkreuzstraße 4, Nürtingen, 72622",
    "url": "https://jazzindermitte.de/programm/jazz-jam-on-tour-mitte-goes-nuertingen/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
+   "uid": "jazz-jazzclub-2027-02-19-randy-ingram-trio-sound-within-a-celebra",
+   "source": "jazzclub",
+   "date": "2027-02-19",
+   "start": "20:00",
+   "title": "Randy Ingram Trio ‘Sound Within: A Celebration of Bill Evans’",
+   "location": "C. Bechstein Centrum",
+   "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/507-randy-ingram-trio-sound-within-a-celebration-of-bill-evans",
    "note": "",
    "cancelled": false,
    "time_guess": false
@@ -1442,6 +1493,18 @@
    "title": "ANDREAS REICHEL QUARTETT",
    "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
    "url": "https://jazzindermitte.de/programm/andreas-reichel-quartett/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
+   "uid": "jazz-jazzclub-2027-02-25-lylac-modern-a-cappella-junge-talente-im",
+   "source": "jazzclub",
+   "date": "2027-02-25",
+   "start": "20:00",
+   "title": "LYLAC – modern a cappella - Junge Talente im Studio",
+   "location": "SWR Studio",
+   "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/508-lylac---modern-a-cappella-junge-talente-im-studio",
    "note": "",
    "cancelled": false,
    "time_guess": false
