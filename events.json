@@ -1594,6 +1594,18 @@
    "time_guess": false
   },
   {
+   "uid": "jazz-jidm-10000068-1805488200-1805497200-jazzindermitte-de",
+   "source": "jidm",
+   "date": "2027-03-19",
+   "start": "20:30",
+   "title": "Friday JAZZ JAM | FUNK & FUSION",
+   "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
+   "url": "https://jazzindermitte.de/programm/friday-jazz-jam-funk-fusion-6/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
    "uid": "jazz-sudhaus-2027-05-01-leslie-mandoki",
    "source": "sudhaus",
    "date": "2027-05-01",
