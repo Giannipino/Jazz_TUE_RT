@@ -1351,21 +1351,6 @@
    "time_guess": false
   },
   {
-   "uid": "jazz-jipk-2027-02-05-rainer-b-hm-trio",
-   "source": "jipk",
-   "date": "2027-02-05",
-   "start": "20:00",
-   "title": "Rainer Böhm Trio",
-   "location": "Westspitze",
-   "url": "https://jipk.net/2027-rainer-boehm-trio-feat-gregor-huebner/",
-   "note": "",
-   "cancelled": false,
-   "time_guess": false,
-   "also": [
-    "Jazzclub Tübingen"
-   ]
-  },
-  {
    "uid": "jazz-jidm-10000052-1801859400-1801868400-jazzindermitte-de",
    "source": "jidm",
    "date": "2027-02-05",
@@ -1373,6 +1358,18 @@
    "title": "Friday JAZZ JAM | MAINSTREAM",
    "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
    "url": "https://jazzindermitte.de/programm/friday-jazz-jam-mainstream-4/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
+   "uid": "jazz-jazzclub-2027-02-05-rainer-b-hm-trio-feat-gregor-h-bner-we-r",
+   "source": "jazzclub",
+   "date": "2027-02-05",
+   "start": "20:30",
+   "title": "Rainer Böhm Trio feat. Gregor Hübner ‘We Remember Richie’",
+   "location": "Club Voltaire Westspitz VVK: 27€ / 22€ (JC Mitglieder) / 15€ (Schül./Stud.), AK: 30€ / 25€ (JC Mitglieder) / 18€ (Schül./Stud.)",
+   "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/504-rainer-boehm-trio-feat-gregor-huebner-we-remember-richie",
    "note": "",
    "cancelled": false,
    "time_guess": false
