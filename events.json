@@ -1368,7 +1368,7 @@
    "date": "2027-02-05",
    "start": "20:30",
    "title": "Rainer Böhm Trio feat. Gregor Hübner ‘We Remember Richie’",
-   "location": "Club Voltaire Westspitz VVK: 27€ / 22€ (JC Mitglieder) / 15€ (Schül./Stud.), AK: 30€ / 25€ (JC Mitglieder) / 18€ (Schül./Stud.)",
+   "location": "Westspitze Saal1 VVK: 27€ / 22€ (JC Mitglieder) / 15€ (Schül./Stud.), AK: 30€ / 25€ (JC Mitglieder) / 18€ (Schül./Stud.)",
    "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/504-rainer-boehm-trio-feat-gregor-huebner-we-remember-richie",
    "note": "",
    "cancelled": false,
@@ -1610,6 +1610,18 @@
    "title": "FOLA DADA & MARTIN MEIXNER | JAZZfrühling",
    "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
    "url": "https://jazzindermitte.de/programm/fola-dada-martin-meixner/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
+   "uid": "jazz-jidm-10000067-1806093000-1806102000-jazzindermitte-de",
+   "source": "jidm",
+   "date": "2027-03-26",
+   "start": "20:30",
+   "title": "Friday HIGHSCHOOL JAZZ | MATTHIAS NICK TRIO",
+   "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
+   "url": "https://jazzindermitte.de/programm/friday-highschool-jazz-matthias-nick-trio/",
    "note": "",
    "cancelled": false,
    "time_guess": false
