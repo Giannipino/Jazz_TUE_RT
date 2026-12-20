@@ -1368,7 +1368,7 @@
    "date": "2027-02-05",
    "start": "20:30",
    "title": "Rainer Böhm Trio feat. Gregor Hübner ‘We Remember Richie’",
-   "location": "Westspitze Saal1 VVK: 27€ / 22€ (JC Mitglieder) / 15€ (Schül./Stud.), AK: 30€ / 25€ (JC Mitglieder) / 18€ (Schül./Stud.)",
+   "location": "Westspitze VVK: 27€ / 22€ (JC Mitglieder) / 15€ (Schül./Stud.), AK: 30€ / 25€ (JC Mitglieder) / 18€ (Schül./Stud.)",
    "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/504-rainer-boehm-trio-feat-gregor-huebner-we-remember-richie",
    "note": "",
    "cancelled": false,
@@ -1622,6 +1622,18 @@
    "title": "Friday HIGHSCHOOL JAZZ | MATTHIAS NICK TRIO",
    "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
    "url": "https://jazzindermitte.de/programm/friday-highschool-jazz-matthias-nick-trio/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
+   "uid": "jazz-jidm-10000071-1806177600-1806188400-jazzindermitte-de",
+   "source": "jidm",
+   "date": "2027-03-27",
+   "start": "20:00",
+   "title": "LINDA KYEI mit RePOT feat. SASCHA KOMMER | JAZZfrühling",
+   "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
+   "url": "https://jazzindermitte.de/programm/linda-kyei-mit-repot-feat-sascha-kommer-jazzfruehling/",
    "note": "",
    "cancelled": false,
    "time_guess": false
