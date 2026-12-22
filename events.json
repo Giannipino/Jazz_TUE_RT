@@ -1156,6 +1156,18 @@
    "time_guess": false
   },
   {
+   "uid": "jazz-jidm-10000074-1798747200-1798768800-jazzindermitte-de",
+   "source": "jidm",
+   "date": "2026-12-31",
+   "start": "20:00",
+   "title": "SILVESTER-FEIER",
+   "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
+   "url": "https://jazzindermitte.de/programm/silvester-feier/",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
    "uid": "jazz-jazzclub-2027-01-06-jam-session-januar-2027",
    "source": "jazzclub",
    "date": "2027-01-06",
@@ -1622,18 +1634,6 @@
    "title": "Friday HIGHSCHOOL JAZZ | MATTHIAS NICK TRIO",
    "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
    "url": "https://jazzindermitte.de/programm/friday-highschool-jazz-matthias-nick-trio/",
-   "note": "",
-   "cancelled": false,
-   "time_guess": false
-  },
-  {
-   "uid": "jazz-jidm-10000071-1806177600-1806188400-jazzindermitte-de",
-   "source": "jidm",
-   "date": "2027-03-27",
-   "start": "20:00",
-   "title": "LINDA KYEI mit RePOT feat. SASCHA KOMMER | JAZZfrühling",
-   "location": "JAZZclub IN DER MITTE e.V., Gartenstraße 36, Reutlingen, 72764",
-   "url": "https://jazzindermitte.de/programm/linda-kyei-mit-repot-feat-sascha-kommer-jazzfruehling/",
    "note": "",
    "cancelled": false,
    "time_guess": false
