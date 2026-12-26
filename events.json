@@ -1543,6 +1543,18 @@
    "time_guess": false
   },
   {
+   "uid": "jazz-jazzclub-2027-03-04-sarah-hanahan-quartet",
+   "source": "jazzclub",
+   "date": "2027-03-04",
+   "start": "20:00",
+   "title": "Sarah Hanahan Quartet",
+   "location": "d.a.i. VVK: 25 €, d.a.i.-Mitglieder 20 €, Studierende 15 €; Aufpreis an der Abendkasse",
+   "url": "https://www.jazzclub-tuebingen.de/veranstaltungen-jazzclub/509-sarah-hanahan-quartet",
+   "note": "",
+   "cancelled": false,
+   "time_guess": false
+  },
+  {
    "uid": "jazz-jidm-10000061-1804278600-1804287600-jazzindermitte-de",
    "source": "jidm",
    "date": "2027-03-05",
